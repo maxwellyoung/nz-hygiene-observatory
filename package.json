@@ -1,0 +1,19 @@
+{
+  "name": "nz-hygiene-observatory",
+  "version": "1.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Strictly passive public DNS, email-authentication, security-header, and RFC 9116 security.txt observatory for New Zealand organisations.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "scan": "node src/scan.mjs",
+    "check": "node src/scan.mjs --domain",
+    "build": "node src/build-dashboard.mjs",
+    "build:visual": "node src/build-summary-card.mjs",
+    "all": "npm test && npm run scan && npm run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

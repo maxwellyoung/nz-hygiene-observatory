@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-12-18",
+    "total": 120,
+    "avgNormalizedScore": 58.7,
+    "dmarcEnforcedPct": 80,
+    "secTxtValidPct": 9,
+    "hstsStrongPct": 65,
+    "caaPct": 17,
+    "mtaStsPct": 26
+  }
+]

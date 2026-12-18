@@ -1,0 +1,67 @@
+{
+  "asOf": "2026-12-18",
+  "ncscStats": [
+    {
+      "label": "NCSC Q3 2026 reported incidents",
+      "value": "1,694",
+      "detail": "Two-year quarterly high (up ~600 from prior quarter), with phishing and credential harvesting up 56%."
+    },
+    {
+      "label": "Direct financial loss (FY 2025/26)",
+      "value": "$23.8M",
+      "detail": "Recorded directly via NCSC NZ reporting channels."
+    },
+    {
+      "label": "Criminal vs state-linked (significant)",
+      "value": "44% / 23%",
+      "detail": "Share of significant NCSC incidents attributed to financially motivated actors vs suspected state-sponsored operations."
+    }
+  ],
+  "incidents": [
+    {
+      "date": "2026-12",
+      "org": "OmniHyper / SkyCity",
+      "sector": "Retail & Travel",
+      "vector": "Third-party gift-voucher vendor breach",
+      "impact": "Customer contact details (names, emails, addresses) and gift voucher codes exposed via third-party platform OmniHyper; SkyCity warned NZ customers of follow-on phishing.",
+      "lesson": "Vendor concentration risk: even if core systems stay intact, marketing and voucher SaaS leaks fuel targeted NZ phishing.",
+      "source": "SecurityBrief NZ / InfoLeak NZ"
+    },
+    {
+      "date": "2026-12",
+      "org": "Woolworths New Zealand",
+      "sector": "Retail & Travel",
+      "vector": "Unauthorized cybercriminal activity (trans-Tasman)",
+      "impact": "Online shopping and Everyday Rewards systems taken offline across NZ and Australia; delivery freezes and store stock disruption.",
+      "lesson": "Availability and supply-chain fragility in essential retail infrastructure.",
+      "source": "SecurityBrief NZ / Insurance Business Mag"
+    },
+    {
+      "date": "2026-02",
+      "org": "MediMap",
+      "sector": "Healthcare",
+      "vector": "Electronic medication platform intrusion & record tampering",
+      "impact": "Platform used by ~60% of NZ aged-care facilities, hospices, and pharmacies taken offline; living patient records maliciously altered (some marked deceased), forcing paper fallback.",
+      "lesson": "Integrity attacks on single-vendor health software create immediate patient-safety risk across hundreds of clinics at once.",
+      "source": "NCSC NZ / Insurance Business Mag"
+    },
+    {
+      "date": "2025-12",
+      "org": "ManageMyHealth",
+      "sector": "Healthcare",
+      "vector": "Stolen valid credentials targeting document module (Kazu ransomware)",
+      "impact": "99,416 NZ patients affected (~91% in Northland); clinical letters, discharge summaries, and referral documents exfiltrated; triggered Privacy Commissioner and Ministry of Health inquiries.",
+      "lesson": "Valid credentials without strict MFA, anomaly detection, and blast-radius isolation turn regional health integrations into national incidents.",
+      "source": "Office of the Privacy Commissioner / Ministry of Health / NZ Police"
+    },
+    {
+      "date": "2025-11",
+      "org": "Lumma Stealer NZ Campaign",
+      "sector": "Cross-sector",
+      "vector": "Infostealer malware harvesting browser sessions & saved logins",
+      "impact": "NCSC proactively contacted ~26,000 New Zealanders whose credentials appeared in Lumma Stealer logs.",
+      "lesson": "Commodity infostealers feed follow-on enterprise and portal takeovers whenever organisations lack phishing-resistant MFA.",
+      "source": "NCSC New Zealand"
+    }
+  ]
+}
