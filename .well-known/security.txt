@@ -1,0 +1,6 @@
+# Aotearoa Cyber Hygiene Observatory - Responsible Disclosure
+Contact: https://github.com/maxwellyoung/nz-hygiene-observatory/issues
+Canonical: https://nz-hygiene-observatory.vercel.app/.well-known/security.txt
+Policy: https://github.com/maxwellyoung/nz-hygiene-observatory#legal--ethical-scope
+Preferred-Languages: en
+Expires: 2027-12-18T00:00:00.000Z
