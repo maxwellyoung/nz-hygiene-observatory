@@ -2,10 +2,10 @@
   {
     "date": "2026-12-18",
     "total": 120,
-    "avgNormalizedScore": 58.7,
+    "avgNormalizedScore": 61.7,
     "dmarcEnforcedPct": 80,
-    "secTxtValidPct": 9,
-    "hstsStrongPct": 65,
+    "secTxtValidPct": 11,
+    "hstsStrongPct": 67,
     "caaPct": 17,
     "mtaStsPct": 26
   }
