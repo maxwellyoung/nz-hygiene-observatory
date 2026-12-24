@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T22:45:09.801Z",
-    "dateKey": "2026-12-23",
+    "generatedAt": "2026-12-24T22:39:08.370Z",
+    "dateKey": "2026-12-24",
     "methodology": "Strictly passive public DNS (TXT SPF, TXT _dmarc, TXT _mta-sts, CAA, MX) and standard HTTPS GET checks for homepage headers and RFC 9116 security.txt. No port scanning, fuzzing, authentication probing, or non-standard paths.",
     "totalOrganisations": 120
   },
@@ -14,17 +14,17 @@
     "spfValid": 118,
     "caaPresent": 20,
     "mtaStsPresent": 31,
-    "secTxtObservable": 78,
+    "secTxtObservable": 80,
     "secTxtValid": 9,
     "secTxtExpired": 4,
     "secTxtMalformed": 1,
-    "secTxtWafBlocked": 42,
-    "webObservable": 95,
-    "hstsStrong": 64,
+    "secTxtWafBlocked": 40,
+    "webObservable": 99,
+    "hstsStrong": 67,
     "cspPresent": 47,
-    "webWafBlocked": 25,
+    "webWafBlocked": 21,
     "avgDnsScore": 30.7,
-    "avgNormalizedScore": 61.4,
+    "avgNormalizedScore": 61.1,
     "mxProviders": [
       {
         "provider": "Microsoft 365",
@@ -71,7 +71,7 @@
       {
         "sector": "Central Govt",
         "count": 15,
-        "avgScore": 78.4,
+        "avgScore": 78.1,
         "avgDnsPct": 85,
         "dmarcEnforced": 14,
         "secTxtValid": 2,
@@ -79,39 +79,24 @@
         "secTxtMalformed": 1,
         "secTxtObservable": 8,
         "hstsStrong": 12,
-        "webObservable": 14,
+        "webObservable": 15,
         "caaPresent": 4,
         "mtaStsPresent": 14
       },
       {
         "sector": "Retail & Travel",
         "count": 15,
-        "avgScore": 67.1,
+        "avgScore": 67.2,
         "avgDnsPct": 72,
         "dmarcEnforced": 12,
         "secTxtValid": 1,
         "secTxtExpired": 1,
         "secTxtMalformed": 0,
         "secTxtObservable": 7,
-        "hstsStrong": 4,
-        "webObservable": 6,
+        "hstsStrong": 6,
+        "webObservable": 8,
         "caaPresent": 6,
         "mtaStsPresent": 3
-      },
-      {
-        "sector": "Banks & Finance",
-        "count": 15,
-        "avgScore": 63.1,
-        "avgDnsPct": 73,
-        "dmarcEnforced": 15,
-        "secTxtValid": 1,
-        "secTxtExpired": 0,
-        "secTxtMalformed": 0,
-        "secTxtObservable": 11,
-        "hstsStrong": 10,
-        "webObservable": 13,
-        "caaPresent": 3,
-        "mtaStsPresent": 1
       },
       {
         "sector": "Local Councils",
@@ -127,6 +112,21 @@
         "webObservable": 11,
         "caaPresent": 2,
         "mtaStsPresent": 2
+      },
+      {
+        "sector": "Banks & Finance",
+        "count": 15,
+        "avgScore": 60.7,
+        "avgDnsPct": 73,
+        "dmarcEnforced": 15,
+        "secTxtValid": 1,
+        "secTxtExpired": 0,
+        "secTxtMalformed": 0,
+        "secTxtObservable": 13,
+        "hstsStrong": 11,
+        "webObservable": 14,
+        "caaPresent": 3,
+        "mtaStsPresent": 1
       },
       {
         "sector": "Education",
@@ -195,7 +195,7 @@
       "name": "ManageMyHealth",
       "domain": "managemyhealth.co.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -272,7 +272,7 @@
       "name": "MediMap",
       "domain": "medimap.co.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -349,7 +349,7 @@
       "name": "Health NZ (Te Whatu Ora)",
       "domain": "tewhatuora.govt.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -427,7 +427,7 @@
       "name": "Ministry of Health",
       "domain": "health.govt.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -509,7 +509,7 @@
       "name": "Southern Cross Health",
       "domain": "southerncross.co.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -528,15 +528,15 @@
       "caa": {
         "status": "present",
         "issuers": [
-          "letsencrypt.org",
-          "pki.goog; cansignhttpexchanges=yes",
-          "comodoca.com",
-          "entrust.net",
-          "ssladmin.microsoft.com",
           "ssl.com",
+          "letsencrypt.org",
+          "comodoca.com",
           "digicert.com; cansignhttpexchanges=yes",
-          "amazon.com",
-          "microsoft.com"
+          "entrust.net",
+          "pki.goog; cansignhttpexchanges=yes",
+          "microsoft.com",
+          "ssladmin.microsoft.com",
+          "amazon.com"
         ],
         "count": 16
       },
@@ -596,7 +596,7 @@
       "name": "nib New Zealand",
       "domain": "nib.co.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -675,7 +675,7 @@
       "name": "Healthify NZ",
       "domain": "healthify.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -752,7 +752,7 @@
       "name": "MyIndici",
       "domain": "myindici.co.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -827,7 +827,7 @@
       "name": "ProCare Health",
       "domain": "procare.co.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -906,7 +906,7 @@
       "name": "Pegasus Health",
       "domain": "pegasus.health.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -984,7 +984,7 @@
       "name": "Pinnacle Health",
       "domain": "pinnacle.health.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -1061,7 +1061,7 @@
       "name": "WellSouth PHO",
       "domain": "wellsouth.org.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -1139,7 +1139,7 @@
       "name": "HealthLink",
       "domain": "healthlink.net",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -1217,7 +1217,7 @@
       "name": "Plunket NZ",
       "domain": "plunket.org.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -1294,7 +1294,7 @@
       "name": "St John NZ (Hato Hone)",
       "domain": "stjohn.org.nz",
       "sector": "Healthcare",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -1323,8 +1323,8 @@
       "mx": {
         "provider": "Proofpoint",
         "hosts": [
-          "mx0b-00a70401.pphosted.com",
-          "mx0a-00a70401.pphosted.com"
+          "mx0a-00a70401.pphosted.com",
+          "mx0b-00a70401.pphosted.com"
         ]
       },
       "securityTxt": {
@@ -1373,7 +1373,7 @@
       "name": "NCSC New Zealand",
       "domain": "ncsc.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -1455,7 +1455,7 @@
       "name": "Inland Revenue (IRD)",
       "domain": "ird.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -1532,7 +1532,7 @@
       "name": "Ministry of Social Development",
       "domain": "msd.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -1614,7 +1614,7 @@
       "name": "Dept. of Internal Affairs",
       "domain": "dia.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -1692,7 +1692,7 @@
       "name": "New Zealand Police",
       "domain": "police.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -1770,7 +1770,7 @@
       "name": "NZ Transport Agency (Waka Kotahi)",
       "domain": "nzta.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -1789,13 +1789,13 @@
       "caa": {
         "status": "present",
         "issuers": [
-          "digicert.com",
-          "awstrust.com",
           "letsencrypt.org",
-          "amazon.com",
-          "sectigo.com",
-          "amazontrust.com",
           "amazonaws.com",
+          "sectigo.com",
+          "amazon.com",
+          "awstrust.com",
+          "digicert.com",
+          "amazontrust.com",
           "pki.goog"
         ],
         "count": 9
@@ -1861,7 +1861,7 @@
       "name": "ACC",
       "domain": "acc.co.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -1939,7 +1939,7 @@
       "name": "MBIE",
       "domain": "mbie.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -1958,9 +1958,9 @@
       "caa": {
         "status": "present",
         "issuers": [
+          "amazon.com",
           "digicert.com",
-          "letsencrypt.org",
-          "amazon.com"
+          "letsencrypt.org"
         ],
         "count": 7
       },
@@ -2021,7 +2021,7 @@
       "name": "Ministry of Education",
       "domain": "education.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -2103,7 +2103,7 @@
       "name": "Ministry of Justice",
       "domain": "justice.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -2187,7 +2187,7 @@
       "name": "Stats NZ",
       "domain": "stats.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -2264,7 +2264,7 @@
       "name": "NZ Customs Service",
       "domain": "customs.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -2342,7 +2342,7 @@
       "name": "Ministry for Primary Industries",
       "domain": "mpi.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -2419,7 +2419,7 @@
       "name": "Dept. of Conservation",
       "domain": "doc.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -2502,7 +2502,7 @@
       "name": "The Treasury NZ",
       "domain": "treasury.govt.nz",
       "sector": "Central Govt",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -2544,8 +2544,8 @@
         "isExpired": false
       },
       "web": {
-        "status": "waf_blocked",
-        "httpStatus": 403,
+        "status": "ok",
+        "httpStatus": 200,
         "finalUrl": "https://www.treasury.govt.nz/",
         "https": true,
         "hsts": {
@@ -2555,7 +2555,7 @@
           "includeSubDomains": true,
           "preload": false
         },
-        "csp": true,
+        "csp": false,
         "xContentTypeOptions": true,
         "frameProtection": true,
         "referrerPolicy": true
@@ -2565,12 +2565,12 @@
         "dnsMax": 45,
         "disclosureScore": null,
         "disclosureMax": 25,
-        "webScore": null,
+        "webScore": 21,
         "webMax": 30,
-        "observablePoints": 38,
-        "observableMax": 45,
+        "observablePoints": 59,
+        "observableMax": 75,
         "fullScore": null,
-        "normalizedScore": 84,
+        "normalizedScore": 79,
         "partialObservation": true,
         "grade": "B"
       }
@@ -2579,7 +2579,7 @@
       "name": "Auckland Council",
       "domain": "aucklandcouncil.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "redirect",
         "mechanism": "redirect",
@@ -2624,7 +2624,7 @@
       "web": {
         "status": "waf_blocked",
         "httpStatus": 406,
-        "finalUrl": "https://www.aucklandcouncil.govt.nz/",
+        "finalUrl": "https://aucklandcouncil.govt.nz/",
         "https": true,
         "hsts": {
           "present": true,
@@ -2657,7 +2657,7 @@
       "name": "Wellington City Council",
       "domain": "wellington.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -2734,7 +2734,7 @@
       "name": "Christchurch City Council",
       "domain": "ccc.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -2811,7 +2811,7 @@
       "name": "Hamilton City Council",
       "domain": "hamilton.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -2888,7 +2888,7 @@
       "name": "Tauranga City Council",
       "domain": "tauranga.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -2965,7 +2965,7 @@
       "name": "Dunedin City Council",
       "domain": "dcc.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -2994,8 +2994,8 @@
       "mx": {
         "provider": "Mimecast",
         "hosts": [
-          "au-smtp-inbound-2.mimecast.com",
-          "au-smtp-inbound-1.mimecast.com"
+          "au-smtp-inbound-1.mimecast.com",
+          "au-smtp-inbound-2.mimecast.com"
         ]
       },
       "securityTxt": {
@@ -3043,7 +3043,7 @@
       "name": "Queenstown Lakes District Council",
       "domain": "qldc.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -3088,7 +3088,7 @@
       "web": {
         "status": "ok",
         "httpStatus": 200,
-        "finalUrl": "https://validate.perfdrive.com/?ssa=a273b58d-6768-48fb-901c-1e86f3c75c13&ssb=73024205222&ssc=https%3A%2F%2Fwww.qldc.govt.nz%2F&ssi=a16c6406-dif2-4436-8bd8-c08fceb980ce&ssk=botmanager_support@radware.com&ssm=41469163260865254105373759793985&ssn=a1a92f2fbd40087b3e5287c28ce5b90dcd8e57dd16dc-1638-4fba-9bee8d&sso=64bd38ec-d872bc346497d872d62e1ff8c16fbb8c3b1522e6a8c5781e&ssp=67119871751798067128179800428720077&ssq=59463276593114737973465931049810000892266&ssr=NTIuMTY1LjEwMy41Mw==&sst=NZ-Hygiene-Observatory/1.1%20(+passive-public-dns-and-rfc9116-check)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1N2RkMTZkYy0xNjM4LTRmYmEtOThlYy1kODcyYmMzNDY0OTcxLTE3OTgwNjU5MzEyNzkwLTAwNDY0Mjk5ZTI0OGRjZjY4MTIxMCIsInV6bXgiOiI3ZmMwMDA5ZTE5ZmM2OC0zMjc1LTRjZDktYjYzNC04MTNjNjYzZWMwMTkxLTE3OTgwNjU5MzEyNzkwLTAxMzU4NGMxY2MzZGFiZGQ0MTIxMCIsInJkIjoicWxkYy5nb3Z0Lm56In0=",
+        "finalUrl": "https://validate.perfdrive.com/?ssa=ae3c9145-2b04-45c1-ae25-0f512df52edd&ssb=58834289237&ssc=https%3A%2F%2Fwww.qldc.govt.nz%2F&ssi=17c99343-dif2-463d-a1b8-9cc72d1ff63e&ssk=botmanager_support@radware.com&ssm=15103124625737947108654965262030&ssn=2c075e401c29f8f3e3da778dfd7afebe21784dfbde72-f7fb-4c72-98c0f8&sso=74b79722-7f69aec165574bd2440ac0ba5b0ab5dd43c42fbb65d8926c&ssp=90192112491798193592179817857812708&ssq=04110415196990606932451969539545250249367&ssr=NDAuODYuMTIuNDE=&sst=NZ-Hygiene-Observatory/1.1%20(+passive-public-dns-and-rfc9116-check)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0ZGZiZGU3Mi1mN2ZiLTRjNzItOTcyMi03ZjY5YWVjMTY1NTcxLTE3OTgxNTE5Njk4MjgwLTAwNGE5OWQ5ZjcyNWQxYjc5MmIxMCIsInV6bXgiOiI3ZmMwMDA3Nzk2YjU0NC0wNjg1LTQxN2QtOTYwNi0zZTMzMDdiMDEyNzQxLTE3OTgxNTE5Njk4MjgwLTAxMzc5Y2Y4NzE2OWJhN2YwYzkxMCIsInJkIjoicWxkYy5nb3Z0Lm56In0=",
         "https": true,
         "hsts": {
           "present": false,
@@ -3121,7 +3121,7 @@
       "name": "Hawke's Bay Regional Council",
       "domain": "hbrc.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -3207,7 +3207,7 @@
       "name": "Hutt City Council",
       "domain": "huttcity.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -3284,7 +3284,7 @@
       "name": "Palmerston North City Council",
       "domain": "pncc.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -3361,7 +3361,7 @@
       "name": "Rotorua Lakes Council",
       "domain": "rotorualakescouncil.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -3380,9 +3380,9 @@
       "caa": {
         "status": "present",
         "issuers": [
+          "amazontrust.com",
           "letsencrypt.org",
-          "amazon.com",
-          "amazontrust.com"
+          "amazon.com"
         ],
         "count": 6
       },
@@ -3443,7 +3443,7 @@
       "name": "Nelson City Council",
       "domain": "nelson.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -3520,7 +3520,7 @@
       "name": "New Plymouth District Council",
       "domain": "npdc.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -3597,7 +3597,7 @@
       "name": "Invercargill City Council",
       "domain": "icc.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -3626,8 +3626,8 @@
       "mx": {
         "provider": "Mimecast",
         "hosts": [
-          "au-smtp-inbound-1.mimecast.com",
-          "au-smtp-inbound-2.mimecast.com"
+          "au-smtp-inbound-2.mimecast.com",
+          "au-smtp-inbound-1.mimecast.com"
         ]
       },
       "securityTxt": {
@@ -3675,7 +3675,7 @@
       "name": "Environment Canterbury",
       "domain": "ecan.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -3752,7 +3752,7 @@
       "name": "Greater Wellington Regional Council",
       "domain": "gw.govt.nz",
       "sector": "Local Councils",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -3829,7 +3829,7 @@
       "name": "ANZ New Zealand",
       "domain": "anz.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -3909,7 +3909,7 @@
       "name": "ASB Bank",
       "domain": "asb.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -3986,7 +3986,7 @@
       "name": "BNZ",
       "domain": "bnz.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -4007,8 +4007,8 @@
         "issuers": [
           "amazon.com",
           "digicert.com",
-          "pki.goog",
-          ";"
+          ";",
+          "pki.goog"
         ],
         "count": 5
       },
@@ -4069,7 +4069,7 @@
       "name": "Westpac NZ",
       "domain": "westpac.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -4105,9 +4105,9 @@
         ]
       },
       "securityTxt": {
-        "status": "waf_blocked",
-        "httpStatus": 403,
-        "url": "https://www.westpac.co.nz/security.txt",
+        "status": "missing",
+        "httpStatus": 404,
+        "url": "https://www.westpac.co.nz/.well-known/security.txt",
         "contacts": [],
         "policy": null,
         "expires": null,
@@ -4133,23 +4133,23 @@
       "score": {
         "dnsScore": 35,
         "dnsMax": 45,
-        "disclosureScore": null,
+        "disclosureScore": 0,
         "disclosureMax": 25,
         "webScore": 26,
         "webMax": 30,
         "observablePoints": 61,
-        "observableMax": 75,
-        "fullScore": null,
-        "normalizedScore": 81,
-        "partialObservation": true,
-        "grade": "B"
+        "observableMax": 100,
+        "fullScore": 61,
+        "normalizedScore": 61,
+        "partialObservation": false,
+        "grade": "C"
       }
     },
     {
       "name": "Kiwibank",
       "domain": "kiwibank.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -4178,8 +4178,8 @@
       "mx": {
         "provider": "Proofpoint",
         "hosts": [
-          "mxa-00789a01.gslb.pphosted.com",
-          "mxb-00789a01.gslb.pphosted.com"
+          "mxb-00789a01.gslb.pphosted.com",
+          "mxa-00789a01.gslb.pphosted.com"
         ]
       },
       "securityTxt": {
@@ -4227,7 +4227,7 @@
       "name": "TSB Bank",
       "domain": "tsb.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -4304,7 +4304,7 @@
       "name": "Sharesies",
       "domain": "sharesies.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -4389,7 +4389,7 @@
       "name": "The Co-operative Bank",
       "domain": "co-operativebank.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -4466,7 +4466,7 @@
       "name": "Heartland Bank",
       "domain": "heartland.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -4546,7 +4546,7 @@
       "name": "SBS Bank",
       "domain": "sbsbank.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -4580,17 +4580,17 @@
         ]
       },
       "securityTxt": {
-        "status": "waf_blocked",
-        "httpStatus": 403,
-        "url": "https://www.sbsbank.co.nz/security.txt",
+        "status": "missing",
+        "httpStatus": 404,
+        "url": "https://www.sbsbank.co.nz/.well-known/security.txt",
         "contacts": [],
         "policy": null,
         "expires": null,
         "isExpired": false
       },
       "web": {
-        "status": "waf_blocked",
-        "httpStatus": 403,
+        "status": "ok",
+        "httpStatus": 200,
         "finalUrl": "https://www.sbsbank.co.nz/",
         "https": true,
         "hsts": {
@@ -4608,23 +4608,23 @@
       "score": {
         "dnsScore": 28,
         "dnsMax": 45,
-        "disclosureScore": null,
+        "disclosureScore": 0,
         "disclosureMax": 25,
-        "webScore": null,
+        "webScore": 18,
         "webMax": 30,
-        "observablePoints": 28,
-        "observableMax": 45,
-        "fullScore": null,
-        "normalizedScore": 62,
-        "partialObservation": true,
-        "grade": "C"
+        "observablePoints": 46,
+        "observableMax": 100,
+        "fullScore": 46,
+        "normalizedScore": 46,
+        "partialObservation": false,
+        "grade": "D"
       }
     },
     {
       "name": "Simplicity NZ",
       "domain": "simplicity.kiwi",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -4704,7 +4704,7 @@
       "name": "Kernel Wealth",
       "domain": "kernelwealth.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -4781,7 +4781,7 @@
       "name": "AMI Insurance",
       "domain": "ami.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -4858,7 +4858,7 @@
       "name": "AA Insurance",
       "domain": "aainsurance.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -4936,7 +4936,7 @@
       "name": "Tower Insurance",
       "domain": "tower.co.nz",
       "sector": "Banks & Finance",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -5014,7 +5014,7 @@
       "name": "University of Auckland",
       "domain": "auckland.ac.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -5091,7 +5091,7 @@
       "name": "University of Otago",
       "domain": "otago.ac.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -5168,7 +5168,7 @@
       "name": "Victoria University of Wellington",
       "domain": "wgtn.ac.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -5245,7 +5245,7 @@
       "name": "University of Canterbury",
       "domain": "canterbury.ac.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "redirect",
         "mechanism": "redirect",
@@ -5322,7 +5322,7 @@
       "name": "Massey University",
       "domain": "massey.ac.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -5341,11 +5341,11 @@
       "caa": {
         "status": "present",
         "issuers": [
+          "ssl.com",
+          "amazon.com",
           "letsencrypt.org",
           "digicert.com",
-          "amazon.com",
-          "pki.goog; cansignhttpexchanges=yes",
-          "ssl.com"
+          "pki.goog; cansignhttpexchanges=yes"
         ],
         "count": 6
       },
@@ -5405,7 +5405,7 @@
       "name": "University of Waikato",
       "domain": "waikato.ac.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -5482,7 +5482,7 @@
       "name": "AUT",
       "domain": "aut.ac.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -5561,7 +5561,7 @@
       "name": "Lincoln University",
       "domain": "lincoln.ac.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -5644,7 +5644,7 @@
       "name": "Open Polytechnic",
       "domain": "openpolytechnic.ac.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -5721,7 +5721,7 @@
       "name": "NZQA",
       "domain": "nzqa.govt.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -5798,7 +5798,7 @@
       "name": "Network for Learning (N4L)",
       "domain": "n4l.co.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -5881,7 +5881,7 @@
       "name": "KAMAR (NZ School SMS)",
       "domain": "kamar.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -5964,7 +5964,7 @@
       "name": "SchoolBridge",
       "domain": "schoolbridge.co.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "missing",
         "mechanism": null,
@@ -6039,7 +6039,7 @@
       "name": "Ara Institute of Canterbury",
       "domain": "ara.ac.nz",
       "sector": "Education",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -6117,7 +6117,7 @@
       "name": "Woolworths NZ",
       "domain": "woolworths.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -6197,7 +6197,7 @@
       "name": "PAK'nSAVE",
       "domain": "paknsave.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -6240,17 +6240,18 @@
       },
       "securityTxt": {
         "status": "missing",
-        "httpStatus": 404,
-        "url": "https://www.paknsave.co.nz/.well-known/security.txt",
+        "httpStatus": 200,
+        "url": "https://maint.paknsave.co.nz/PAKnSave%20-%20Error%201000.htm",
+        "reason": "html_soft_404",
         "contacts": [],
         "policy": null,
         "expires": null,
         "isExpired": false
       },
       "web": {
-        "status": "waf_blocked",
-        "httpStatus": 403,
-        "finalUrl": "https://www.paknsave.co.nz/",
+        "status": "ok",
+        "httpStatus": 200,
+        "finalUrl": "https://maint.paknsave.co.nz/PAKnSave%20-%20Error%201000.htm",
         "https": true,
         "hsts": {
           "present": true,
@@ -6259,23 +6260,23 @@
           "includeSubDomains": true,
           "preload": false
         },
-        "csp": true,
-        "xContentTypeOptions": true,
-        "frameProtection": true,
-        "referrerPolicy": true
+        "csp": false,
+        "xContentTypeOptions": false,
+        "frameProtection": false,
+        "referrerPolicy": false
       },
       "score": {
         "dnsScore": 39,
         "dnsMax": 45,
         "disclosureScore": 0,
         "disclosureMax": 25,
-        "webScore": null,
+        "webScore": 18,
         "webMax": 30,
-        "observablePoints": 39,
-        "observableMax": 70,
-        "fullScore": null,
-        "normalizedScore": 56,
-        "partialObservation": true,
+        "observablePoints": 57,
+        "observableMax": 100,
+        "fullScore": 57,
+        "normalizedScore": 57,
+        "partialObservation": false,
         "grade": "C"
       }
     },
@@ -6283,7 +6284,7 @@
       "name": "New World",
       "domain": "newworld.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -6326,17 +6327,18 @@
       },
       "securityTxt": {
         "status": "missing",
-        "httpStatus": 404,
-        "url": "https://www.newworld.co.nz/.well-known/security.txt",
+        "httpStatus": 200,
+        "url": "https://maint.newworld.co.nz/index.html",
+        "reason": "html_soft_404",
         "contacts": [],
         "policy": null,
         "expires": null,
         "isExpired": false
       },
       "web": {
-        "status": "waf_blocked",
-        "httpStatus": 403,
-        "finalUrl": "https://www.newworld.co.nz/",
+        "status": "ok",
+        "httpStatus": 200,
+        "finalUrl": "https://maint.newworld.co.nz/index.html",
         "https": true,
         "hsts": {
           "present": true,
@@ -6345,23 +6347,23 @@
           "includeSubDomains": true,
           "preload": false
         },
-        "csp": true,
-        "xContentTypeOptions": true,
-        "frameProtection": true,
-        "referrerPolicy": true
+        "csp": false,
+        "xContentTypeOptions": false,
+        "frameProtection": false,
+        "referrerPolicy": false
       },
       "score": {
         "dnsScore": 39,
         "dnsMax": 45,
         "disclosureScore": 0,
         "disclosureMax": 25,
-        "webScore": null,
+        "webScore": 18,
         "webMax": 30,
-        "observablePoints": 39,
-        "observableMax": 70,
-        "fullScore": null,
-        "normalizedScore": 56,
-        "partialObservation": true,
+        "observablePoints": 57,
+        "observableMax": 100,
+        "fullScore": 57,
+        "normalizedScore": 57,
+        "partialObservation": false,
         "grade": "C"
       }
     },
@@ -6369,7 +6371,7 @@
       "name": "The Warehouse",
       "domain": "thewarehouse.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -6447,7 +6449,7 @@
       "name": "Trade Me",
       "domain": "trademe.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -6468,10 +6470,10 @@
         "issuers": [
           "letsencrypt.org",
           "digicert.com",
-          "certainly.com",
-          "amazonaws.com",
           "pki.goog",
-          "globalsign.com"
+          "globalsign.com",
+          "amazonaws.com",
+          "certainly.com"
         ],
         "count": 6
       },
@@ -6486,7 +6488,7 @@
           "aspmx.l.google.com",
           "alt1.aspmx.l.google.com",
           "alt2.aspmx.l.google.com",
-          "alt3.aspmx.l.google.com"
+          "alt4.aspmx.l.google.com"
         ]
       },
       "securityTxt": {
@@ -6539,7 +6541,7 @@
       "name": "Air New Zealand",
       "domain": "airnewzealand.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -6631,7 +6633,7 @@
       "name": "SkyCity Auckland",
       "domain": "skycityauckland.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "missing",
         "mechanism": null,
@@ -6708,7 +6710,7 @@
       "name": "Kathmandu",
       "domain": "kathmandu.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -6785,7 +6787,7 @@
       "name": "Briscoes",
       "domain": "briscoes.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -6862,7 +6864,7 @@
       "name": "Noel Leeming",
       "domain": "noelleeming.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -6948,7 +6950,7 @@
       "name": "PB Tech",
       "domain": "pbtech.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -7026,7 +7028,7 @@
       "name": "Mighty Ape",
       "domain": "mightyape.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -7106,7 +7108,7 @@
       "name": "Chemist Warehouse NZ",
       "domain": "chemistwarehouse.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -7184,7 +7186,7 @@
       "name": "Mitre 10 NZ",
       "domain": "mitre10.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -7261,7 +7263,7 @@
       "name": "Bunnings NZ",
       "domain": "bunnings.co.nz",
       "sector": "Retail & Travel",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -7345,7 +7347,7 @@
       "name": "Spark NZ",
       "domain": "spark.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -7380,7 +7382,7 @@
       "securityTxt": {
         "status": "waf_blocked",
         "httpStatus": 200,
-        "url": "https://www.spark.co.nz/online/request-blocked?_event_transid=2076336914",
+        "url": "https://www.spark.co.nz/online/request-blocked?_event_transid=2076338036",
         "contacts": [],
         "policy": null,
         "expires": null,
@@ -7422,7 +7424,7 @@
       "name": "One NZ",
       "domain": "one.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "redirect",
         "mechanism": "redirect",
@@ -7501,7 +7503,7 @@
       "name": "2degrees",
       "domain": "2degrees.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -7583,7 +7585,7 @@
       "name": "Chorus",
       "domain": "chorus.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -7662,7 +7664,7 @@
       "name": "NZ Post",
       "domain": "nzpost.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -7740,7 +7742,7 @@
       "name": "Mercury Energy",
       "domain": "mercury.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -7818,7 +7820,7 @@
       "name": "Genesis Energy",
       "domain": "genesisenergy.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -7900,7 +7902,7 @@
       "name": "Contact Energy",
       "domain": "contact.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -7983,7 +7985,7 @@
       "name": "Meridian Energy",
       "domain": "meridianenergy.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -8060,7 +8062,7 @@
       "name": "Vector",
       "domain": "vector.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "redirect",
         "mechanism": "redirect",
@@ -8137,7 +8139,7 @@
       "name": "Transpower",
       "domain": "transpower.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -8214,7 +8216,7 @@
       "name": "Auckland Airport",
       "domain": "aucklandairport.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -8291,7 +8293,7 @@
       "name": "Wellington Airport",
       "domain": "wellingtonairport.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -8368,7 +8370,7 @@
       "name": "KiwiRail",
       "domain": "kiwirail.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -8397,8 +8399,8 @@
       "mx": {
         "provider": "Proofpoint",
         "hosts": [
-          "mxb-005eed02.gslb.pphosted.com",
-          "mxa-005eed02.gslb.pphosted.com"
+          "mxa-005eed02.gslb.pphosted.com",
+          "mxb-005eed02.gslb.pphosted.com"
         ]
       },
       "securityTxt": {
@@ -8446,7 +8448,7 @@
       "name": "Powerco",
       "domain": "powerco.co.nz",
       "sector": "Telco & Infrastructure",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -8523,7 +8525,7 @@
       "name": "Xero",
       "domain": "xero.com",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -8603,7 +8605,7 @@
       "name": "Datacom",
       "domain": "datacom.com",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -8680,7 +8682,7 @@
       "name": "Catalyst IT",
       "domain": "catalyst.net.nz",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -8757,7 +8759,7 @@
       "name": "Pushpay",
       "domain": "pushpay.com",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -8842,7 +8844,7 @@
       "name": "Vista Group",
       "domain": "vistagroup.co",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -8919,7 +8921,7 @@
       "name": "Serko",
       "domain": "serko.com",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -8996,7 +8998,7 @@
       "name": "Timely",
       "domain": "gettimely.com",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -9073,7 +9075,7 @@
       "name": "Hnry",
       "domain": "hnry.co.nz",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -9158,7 +9160,7 @@
       "name": "Fergus",
       "domain": "fergus.com",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -9235,7 +9237,7 @@
       "name": "AskNicely",
       "domain": "asknicely.com",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -9315,7 +9317,7 @@
       "name": "Rocket Lab",
       "domain": "rocketlabusa.com",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -9393,7 +9395,7 @@
       "name": "Halter",
       "domain": "halterhq.com",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "soft_fail",
         "mechanism": "~all",
@@ -9478,7 +9480,7 @@
       "name": "Tradify",
       "domain": "tradifyhq.com",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -9555,7 +9557,7 @@
       "name": "Dawn Aerospace",
       "domain": "dawnaerospace.com",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
@@ -9632,7 +9634,7 @@
       "name": "TradeWindow",
       "domain": "tradewindow.io",
       "sector": "NZ Tech & SaaS",
-      "scannedAt": "2026-12-23T22:45:09.801Z",
+      "scannedAt": "2026-12-24T22:39:08.370Z",
       "spf": {
         "status": "strict_fail",
         "mechanism": "-all",
