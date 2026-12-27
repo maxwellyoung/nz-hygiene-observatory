@@ -78,5 +78,15 @@
     "hstsStrongPct": 69,
     "caaPct": 17,
     "mtaStsPct": 26
+  },
+  {
+    "date": "2026-12-27",
+    "total": 120,
+    "avgNormalizedScore": 61.4,
+    "dmarcEnforcedPct": 80,
+    "secTxtValidPct": 11,
+    "hstsStrongPct": 66,
+    "caaPct": 17,
+    "mtaStsPct": 26
   }
 ]
