@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-29",
+  "summary": {
+    "total": 120,
+    "dmarcEnforced": 95,
+    "dmarcReject": 67,
+    "dmarcNone": 22,
+    "dmarcMissing": 3,
+    "spfValid": 117,
+    "caaPresent": 19,
+    "mtaStsPresent": 31,
+    "secTxtObservable": 77,
+    "secTxtValid": 9,
+    "secTxtExpired": 4,
+    "secTxtMalformed": 1,
+    "secTxtWafBlocked": 42,
+    "webObservable": 93,
+    "hstsStrong": 63,
+    "cspPresent": 43,
+    "webWafBlocked": 21,
+    "avgDnsScore": 30.3,
+    "avgNormalizedScore": 60.3,
+    "mxProviders": [
+      {
+        "provider": "Microsoft 365",
+        "count": 57,
+        "pct": 48
+      },
+      {
+        "provider": "Proofpoint",
+        "count": 15,
+        "pct": 13
+      },
+      {
+        "provider": "Self-hosted / Other",
+        "count": 15,
+        "pct": 13
+      },
+      {
+        "provider": "Mimecast",
+        "count": 13,
+        "pct": 11
+      },
+      {
+        "provider": "Google Workspace",
+        "count": 12,
+        "pct": 10
+      },
+      {
+        "provider": "None",
+        "count": 4,
+        "pct": 3
+      },
+      {
+        "provider": "SMX (NZ)",
+        "count": 3,
+        "pct": 3
+      },
+      {
+        "provider": "Trend Micro",
+        "count": 1,
+        "pct": 1
+      }
+    ],
+    "sectors": [
+      {
+        "sector": "Central Govt",
+        "count": 15,
+        "avgScore": 77.3,
+        "avgDnsPct": 85,
+        "dmarcEnforced": 14,
+        "secTxtValid": 2,
+        "secTxtExpired": 1,
+        "secTxtMalformed": 1,
+        "secTxtObservable": 8,
+        "hstsStrong": 12,
+        "webObservable": 15,
+        "caaPresent": 4,
+        "mtaStsPresent": 14
+      },
+      {
+        "sector": "Banks & Finance",
+        "count": 15,
+        "avgScore": 63.7,
+        "avgDnsPct": 73,
+        "dmarcEnforced": 15,
+        "secTxtValid": 1,
+        "secTxtExpired": 0,
+        "secTxtMalformed": 0,
+        "secTxtObservable": 11,
+        "hstsStrong": 11,
+        "webObservable": 14,
+        "caaPresent": 3,
+        "mtaStsPresent": 1
+      },
+      {
+        "sector": "Retail & Travel",
+        "count": 15,
+        "avgScore": 63.1,
+        "avgDnsPct": 71,
+        "dmarcEnforced": 12,
+        "secTxtValid": 1,
+        "secTxtExpired": 1,
+        "secTxtMalformed": 0,
+        "secTxtObservable": 6,
+        "hstsStrong": 3,
+        "webObservable": 4,
+        "caaPresent": 6,
+        "mtaStsPresent": 3
+      },
+      {
+        "sector": "Education",
+        "count": 14,
+        "avgScore": 59.4,
+        "avgDnsPct": 70,
+        "dmarcEnforced": 12,
+        "secTxtValid": 1,
+        "secTxtExpired": 0,
+        "secTxtMalformed": 0,
+        "secTxtObservable": 8,
+        "hstsStrong": 5,
+        "webObservable": 9,
+        "caaPresent": 3,
+        "mtaStsPresent": 7
+      },
+      {
+        "sector": "Local Councils",
+        "count": 16,
+        "avgScore": 57.5,
+        "avgDnsPct": 58,
+        "dmarcEnforced": 10,
+        "secTxtValid": 0,
+        "secTxtExpired": 0,
+        "secTxtMalformed": 0,
+        "secTxtObservable": 6,
+        "hstsStrong": 9,
+        "webObservable": 11,
+        "caaPresent": 1,
+        "mtaStsPresent": 2
+      },
+      {
+        "sector": "Telco & Infrastructure",
+        "count": 15,
+        "avgScore": 56.9,
+        "avgDnsPct": 64,
+        "dmarcEnforced": 12,
+        "secTxtValid": 1,
+        "secTxtExpired": 1,
+        "secTxtMalformed": 0,
+        "secTxtObservable": 12,
+        "hstsStrong": 7,
+        "webObservable": 14,
+        "caaPresent": 1,
+        "mtaStsPresent": 1
+      },
+      {
+        "sector": "NZ Tech & SaaS",
+        "count": 15,
+        "avgScore": 52.8,
+        "avgDnsPct": 60,
+        "dmarcEnforced": 11,
+        "secTxtValid": 2,
+        "secTxtExpired": 1,
+        "secTxtMalformed": 0,
+        "secTxtObservable": 12,
+        "hstsStrong": 7,
+        "webObservable": 12,
+        "caaPresent": 0,
+        "mtaStsPresent": 1
+      },
+      {
+        "sector": "Healthcare",
+        "count": 15,
+        "avgScore": 52.3,
+        "avgDnsPct": 59,
+        "dmarcEnforced": 9,
+        "secTxtValid": 1,
+        "secTxtExpired": 0,
+        "secTxtMalformed": 0,
+        "secTxtObservable": 14,
+        "hstsStrong": 9,
+        "webObservable": 14,
+        "caaPresent": 1,
+        "mtaStsPresent": 2
+      }
+    ]
+  }
+}
