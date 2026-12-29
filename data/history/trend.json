@@ -92,11 +92,11 @@
   {
     "date": "2026-12-29",
     "total": 120,
-    "avgNormalizedScore": 60.3,
-    "dmarcEnforcedPct": 79,
-    "secTxtValidPct": 12,
-    "hstsStrongPct": 68,
-    "caaPct": 16,
+    "avgNormalizedScore": 61.6,
+    "dmarcEnforcedPct": 80,
+    "secTxtValidPct": 11,
+    "hstsStrongPct": 70,
+    "caaPct": 17,
     "mtaStsPct": 26
   }
 ]
