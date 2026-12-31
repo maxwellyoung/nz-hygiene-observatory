@@ -102,10 +102,10 @@
   {
     "date": "2026-12-31",
     "total": 120,
-    "avgNormalizedScore": 61.2,
+    "avgNormalizedScore": 61.3,
     "dmarcEnforcedPct": 80,
-    "secTxtValidPct": 11,
-    "hstsStrongPct": 67,
+    "secTxtValidPct": 12,
+    "hstsStrongPct": 68,
     "caaPct": 17,
     "mtaStsPct": 26
   }
